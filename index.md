@@ -15,12 +15,12 @@ The lab also operates the [Madison Tech Clinic](https://techclinic.cs.wisc.edu/)
   <div>
     <h2>PhD Students</h2>
     <ul>
-      <li><a href="https://www.majedalmansoori.com/">Majed Almansoori</a></li>
-      <li><a href="https://naman.github.io/">Naman Gupta</a></li>
-      <li><a href="https://michelle-jensen.github.io/">Michelle Jensen</a></li>
-      <li><a href="https://nonnenkamp.com/">Julia Nonnenkamp</a></li>
-      <li><a href="https://www.ruifengxu.com/">Ruifeng Xu</a></li>
       <li><a href="https://eagleateme.github.io/">Akhil Vanukuri</a></li>
+      <li><a href="https://nonnenkamp.com/">Julia Nonnenkamp</a></li>
+      <li><a href="https://www.majedalmansoori.com/">Majed Almansoori</a></li>
+      <li><a href="https://michelle-jensen.github.io/">Michelle Jensen</a></li>
+      <li><a href="https://naman.github.io/">Naman Gupta</a></li>
+      <li><a href="https://www.ruifengxu.com/">Ruifeng Xu</a></li>
     </ul>
   </div>
   <div>
