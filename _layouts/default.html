@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WISPR Lab — UW–Madison</title>
+  <link rel="stylesheet" href="concrete.css">
+  <style>
+    main { margin: 2.5rem auto; }
+    .logos { display: flex; gap: 1.5rem; align-items: center; margin: 1.5rem 0; }
+    .logos a { display: inline-flex; align-items: center; gap: 0.4rem; }
+    .logos img { width: 1.1em; height: 1.1em; }
+    @media (prefers-color-scheme: dark) { .logos img[src*="github"] { filter: invert(1); } }
+    .columns { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    @media (max-width: 520px) { .columns { grid-template-columns: 1fr; gap: 0; } }
+  </style>
+</head>
+<body>
+  <main>{{ content }}</main>
+</body>
+</html>

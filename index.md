@@ -1,15 +1,3 @@
-<link rel="stylesheet" href="concrete.css">
-<style>
-main, .markdown-body { max-width: 660px !important; margin: 2.5rem auto !important; padding: 0 1rem; }
-.markdown-body > h1:first-child, .markdown-body > .footer { display: none; }
-.logos { display: flex; gap: 1.5rem; align-items: center; margin: 1.5rem 0; }
-.logos a { display: inline-flex; align-items: center; gap: 0.4rem; }
-.logos img { width: 1.1em; height: 1.1em; }
-@media (prefers-color-scheme: dark) { .logos img[src*="github"] { filter: invert(1); } }
-.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
-@media (max-width: 520px) { .columns { grid-template-columns: 1fr; gap: 0; } }
-</style>
-
 # Wisconsin Safety, Security, and Privacy Research Lab
 
 The **WiSPR Lab** is a computer science research lab at the University of Wisconsin–Madison led by [Rahul Chatterjee](https://pages.cs.wisc.edu/~chatterjee/) and associated with [madS&P](https://madsp.cs.wisc.edu/). Our research focuses on security and privacy for everyday people, including authentication systems, security  education, smart home devices, and mitigations for technology-facilitated abuse. 
