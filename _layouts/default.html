@@ -6,16 +6,21 @@
   <title>WISPR Lab — UW–Madison</title>
   <link rel="stylesheet" href="concrete.css">
   <style>
-    main { margin: 2.5rem auto; }
+    body { min-height: 100vh; display: flex; flex-direction: column; }
+    main { padding-top: 2rem; padding-bottom: 2rem; }
     .logos { display: flex; gap: 1.5rem; align-items: center; margin: 1.5rem 0; }
     .logos a { display: inline-flex; align-items: center; gap: 0.4rem; }
     .logos img { width: 1.1em; height: 1.1em; }
     @media (prefers-color-scheme: dark) { .logos img[src*="github"] { filter: invert(1); } }
     .columns { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
     @media (max-width: 520px) { .columns { grid-template-columns: 1fr; gap: 0; } }
+    footer { margin: 0 auto 1.5rem; font-size: 0.8em;}
   </style>
 </head>
 <body>
   <main>{{ content }}</main>
+  <footer>
+    <p>&copy; 2026 WISPR Lab. Using <a href="https://concrete.style/">concrete.css</a>.</p>
+  </footer>
 </body>
 </html>
