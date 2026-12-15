@@ -8,7 +8,7 @@ The lab also operates the [Madison Tech Clinic](https://techclinic.cs.wisc.edu/)
 ## Links 
 <div class="logos">
   <a href="https://github.com/WISPR-lab"><img src="https://github.githubassets.com/favicons/favicon.svg" alt="">GitHub</a>
-  <a href="https://dblp.org/pid/03/9962.html"><img src="https://dblp.org/img/dblp.icon.192x192.png" alt="">Papers (DBLP)</a>
+  <a href="https://dblp.org/pid/03/9962.html"><img src="imgs/dblp.png" alt="">Papers (DBLP)</a>
 </div>
 
 <div class="columns">
